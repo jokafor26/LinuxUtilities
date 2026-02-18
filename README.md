@@ -2,13 +2,13 @@
 
 Linux Utilities
 
-Testing some Linux utility commands.
+Testing Linux utility commands.
 
 I used the who command to figure out who is logged in on a specific terminal.
 
  ![Image](https://github.com/user-attachments/assets/2618c72c-099c-4716-b660-4a538fa995e7)
 
-I could keep other users from write or talk to communicate with me I will have to use the mesg command which would prevent others from using terminal I’m using. So, I could view things without it being overwritten almost like a do not disturb terminal. When the command cp to_do done is executed this would make a copy of the file and name it done. meanwhile the mv to_to done command would rename a file without making a copy of the file but it would name the file done.
+I could keep other users from write or talk to communicate with me I will have to use the mesg command which would prevent others from using the terminal I’m using so I could view things without it being overwritten almost like a do not disturb terminal. When the command cp to_do done is executed this would make a copy of the file and name it done. meanwhile the mv to_to done command would rename a file without making a copy of the file but it would name the file done.
 
 The results of giving the which utility the name of a command that resides in a director is this. It does not display information. 
 
